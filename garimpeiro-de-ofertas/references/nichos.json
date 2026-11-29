@@ -1,0 +1,43 @@
+{
+  "_como_usar": "Palavras por idioma, tiradas de cerebro-das-vsls.md (mecanismo primeiro, dor depois). O script escolhe o idioma pelo país. 'memoria.pt' e 'prostata' foram traduzidos/derivados, sem VSL na base: revisar com o tempo.",
+  "fe": {
+    "palavras": {
+      "pt": ["oração sagrada", "anjo da guarda", "São Miguel Arcanjo", "Vaticano escondeu", "manuscrito Vaticano", "frequência cura", "Salmos 91", "desatadora dos nós", "milagre financeiro", "glândula pineal", "Padre Pio", "Deus não te esqueceu"],
+      "es": ["ángel de la guarda", "arcángel", "Salmo 91", "oración milagro", "frecuencia sanación", "manuscrito Vaticano", "abundancia divina", "bloqueos invisibles"],
+      "en": ["sealed words", "manuscript Vatican", "guardian angel", "archangel Michael", "one-minute prayer", "healing prayer", "prosperity prayer", "you were chosen"],
+      "fr": ["prière sacrée", "ange gardien", "archange Michel", "saint Antoine", "Vatican manuscrit", "fréquence guérison", "chant sacré", "miracle 7 jours"]
+    }
+  },
+  "taro": {
+    "palavras": {
+      "pt": ["sua leitura está pronta", "tarô dos anjos", "cigana", "ritual da lua", "semente energética", "leitura de cartas"]
+    }
+  },
+  "emagrecimento": {
+    "palavras": {
+      "pt": ["Mounjaro natural", "truque da gelatina", "emagrecer sem dieta", "GLP-1 natural", "barriga menopausa"],
+      "es": ["truco de la gelatina", "Mounjaro natural", "sin dietas ni ejercicio", "GLP-1", "menopausia barriga", "kilos en 10 días"],
+      "en": ["baking soda trick", "Ozempic natural", "pink salt trick", "gelatin trick", "food noise", "10-second morning ritual"],
+      "fr": ["Mounjaro naturel", "recette maison maigrir", "vinaigre de cidre", "effet bariatrique", "mincir après 40 ans", "sans régime"]
+    }
+  },
+  "memoria": {
+    "palavras": {
+      "pt": ["perda de memória", "névoa mental", "Alzheimer frequência", "esquecimento idosos", "cérebro lento"],
+      "es": ["neurocirujano memoria", "mielina", "niebla mental", "olvidas todo", "cerebro lento", "15 minutos cerebro"],
+      "it": ["vuoti di memoria", "perdita di memoria", "frequenza memoria", "onda sonora cervello", "Giappone memoria", "premio Nobel memoria"]
+    }
+  },
+  "vitalidade_masculina": {
+    "palavras": {
+      "fr": ["astuce du bicarbonate", "dysfonction érectile", "oublie les pilules", "érection naturel", "Viagra naturel", "testostérone"],
+      "es": ["disfunción eréctil", "durar más en la cama", "Viagra natural"]
+    }
+  },
+  "prostata": {
+    "palavras": {
+      "pt": ["próstata aumentada", "levantar à noite para urinar", "próstata natural"],
+      "en": ["enlarged prostate", "prostate trick", "wake up to pee"]
+    }
+  }
+}
